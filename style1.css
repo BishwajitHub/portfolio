@@ -1,9 +1,3 @@
-html,body{
-    margin: 0;
-    padding: 0;
-    overflow-x: hidden;
-}
-
 * {
     margin: 0;
     padding: 0;
@@ -12,53 +6,58 @@ html,body{
 }
 
 .navbar {
-  height: 80px;
-  background-color: #058f8f;
-  display: flex;
-  justify-content: space-between; 
-  align-items: center;
-  position: fixed;   /* ✅ stays fixed at the top */
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 1000;     /* stays above everything */
+    height: 80px;
+    background-color: #058f8f;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    /* ✅ stays fixed at the top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    /* stays above everything */
 }
 
 body {
-  margin: 0;
-  padding: 0;
-  overflow-x: hidden;
-  padding-top: 80px;  /* ✅ same as navbar height */
-  background-color: #058f8f;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    padding-top: 80px;
+    /* ✅ same as navbar height */
+    background-color: #058f8f;
 }
-/* nave after boder color  */
+
+/* nave after boder color */
 .section {
-  list-style: none;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 80px;
-  margin: 0;
-  padding: 0;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+    margin: 0;
+    padding: 0;
 }
 
 .section li {
-    flex: 1;                        
-    text-align: center;            
+    flex: 1;
+    text-align: center;
 }
 
 .section li a {
-  display: block;
-  color: white;
-  text-decoration: none;
-  font-weight: bold;
-  font-size: 18px;
-  line-height: 80px;
-  transition: color 0.3s ease;
-  text-align: left;
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+    line-height: 80px;
+    transition: color 0.3s ease;
+    text-align: left;
 }
+
 .mylogo img {
-   display: block; 
+    display: block;
     height: 85px;
     width: 120px;
     margin-top: 10%;
@@ -68,20 +67,12 @@ body {
     padding: 2pt;
 }
 
-/* Nave end  */
-
-
-
-
-
-
-
-
+/* Nave end */
 .about {
     display: flex;
     width: 100%;
     position: relative;
-    flex-wrap: wrap; 
+    flex-wrap: wrap;
 }
 
 .about-text {
@@ -92,7 +83,7 @@ body {
     flex-direction: column;
     justify-content: center;
     z-index: 2;
-    min-width: 300px; 
+    min-width: 300px;
 }
 
 .about-text h2 {
@@ -108,23 +99,23 @@ body {
     font-weight: bold;
     margin-bottom: 20px;
     text-align: center;
-    
 }
 
 /* see more button */
-.box{
+.box {
     width: 7rem;
     height: 2rem;
     border-radius: 44%;
     background-color: #6c26817a;
     border: red;
 }
-.box:hover{
+
+.box:hover {
     color: rgb(177, 248, 11);
     background-color: red;
 }
 
-.about-text{
+.about-text {
     font-size: 1.1rem;
     line-height: 1.6;
     color: #000000dd;
@@ -135,8 +126,7 @@ body {
     flex: 1;
     background: url('background.png') no-repeat center center/cover;
     position: relative;
-    min-height: 300px; 
-    
+    min-height: 300px;
 }
 
 .about-image::before {
@@ -144,55 +134,53 @@ body {
     position: absolute;
     left: 0;
     top: 0;
-    width: 200px; 
+    width: 200px;
     height: 100%;
     background: linear-gradient(to right, rgb(0, 0, 0), transparent);
 }
 
-
 .education {
-  padding: 20px;
-  font-family: Arial, sans-serif;
-  align-items: center;
-  font-family:cursive;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    align-items: center;
+    font-family: cursive;
 }
 
-
 .education table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 20px; 
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 20px;
 }
 
 .education th,
 .education td {
-  border: 5px solid #e0f80bb7;
-  padding: 15px 20px; 
-  text-align: left;
-  transition: all 0.3s ease; 
+    border: 5px solid #e0f80bb7;
+    padding: 15px 20px;
+    text-align: left;
+    transition: all 0.3s ease;
 }
 
 .education th {
-  background: #398126;
-  color: white;
+    background: #398126;
+    color: white;
 }
 
 .education td {
-  color: #000000;
-  background-color: #e9f7f3; 
+    color: #000000;
+    background-color: #e9f7f3;
 }
 
 /* Hover effect on table rows */
 .education tr:hover td {
-  background-color: #464ff2;  
-  color: white;            
+    background-color: #464ff2;
+    color: white;
 }
 
- h2 {
+h2 {
     text-align: center;
     font-size: 2.5rem;
     margin-top: 50px;
-     margin-bottom: 50px;
+    margin-bottom: 50px;
     color: rgb(87, 33, 33);
 }
 
@@ -214,7 +202,7 @@ body {
     background: rgb(255, 255, 255);
     padding: 25px 15px;
     border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
     transition: all 0.3s ease;
     cursor: pointer;
 }
@@ -239,10 +227,9 @@ body {
 
 .skill-card:hover {
     transform: translateY(-8px);
-    background:  wheat;
-   color: rgb(170, 24, 24);
+    background: wheat;
+    color: rgb(170, 24, 24);
 }
-
 
 .skill-card:hover i {
     transform: scale(1.2);
@@ -253,7 +240,7 @@ body {
     color: white;
 }
 
-.soft-skill{
+.soft-skill {
     text-align: center;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
@@ -261,7 +248,8 @@ body {
     max-width: 90%;
     margin: auto;
 }
-.skill-box{
+
+.skill-box {
     background: rgb(62, 112, 108);
     /* padding: 25px 15px; */
     border-radius: 12px;
@@ -269,13 +257,15 @@ body {
     /* transition: all 0.3s ease; */
     cursor: pointer;
 }
+
 .skill-box i {
     font-size: 3rem;
     margin-bottom: 15px;
     color: #ff6600;
     transition: transform 0.3s ease;
 }
-.skill-box h3{
+
+.skill-box h3 {
     font-size: 1.3rem;
     margin-bottom: 10px;
 }
@@ -286,6 +276,7 @@ body {
     background: wheat;
     color: rgb(170, 24, 24);
 }
+
 .skill-box:hover i {
     color: yellowgreen;
 }
@@ -296,19 +287,20 @@ body {
     margin-top: 50px;
     display: flex;
     justify-content: center;
-    flex-wrap: wrap; 
-    gap: 30px; 
+    flex-wrap: wrap;
+    gap: 30px;
 }
 
 .footer-icons a {
-  font-size: 24px; 
-  color: #f92e2e; 
-  transition: color 0.3s ease, transform 0.2s ease;
+    font-size: 24px;
+    color: #f92e2e;
+    transition: color 0.3s ease, transform 0.2s ease;
 }
 
 .footer-icons a:hover {
-  color: #000dff;
-  transform: scale(1.2); /* Added for modern look */
+    color: #000dff;
+    transform: scale(1.2);
+    /* Added for modern look */
 }
 
 /* 🔹 Responsive Fixes */
@@ -322,12 +314,10 @@ body {
         text-align: center;
     }
 
-    /* .about-text p {
-        max-width: 100%;
-    } */
-
+    /* .about-text p { max-width: 100%; } */
     .about-image::before {
-        width: 100px; /* reduce gradient fade on smaller screens */
+        width: 100px;
+        /* reduce gradient fade on smaller screens */
     }
 
     .education table {
@@ -340,7 +330,7 @@ body {
     }
 }
 
-.Nepal{
+.Nepal {
     font-style: italic;
     color: #eee3d4;
     background: rgb(62, 112, 108);
@@ -349,15 +339,18 @@ body {
     padding: 25px 15px;
     border-radius: 12px;
 }
-.Nepal i,h1{
+
+.Nepal i,
+h1 {
     color: yellow
 }
+
 .Nepal h3 {
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     color: #000000dd;
 }
 
-.myphoto img{
+.myphoto img {
     background-size: cover;
     background-repeat: no-repeat;
     position: relative;
@@ -368,20 +361,23 @@ body {
     border: 2px solid;
     border-color: #535050;
     display: block;
-    border: 5px solid rgb(247, 229, 247);   
+    border: 5px solid rgb(247, 229, 247);
     display: inline-block;
-    padding: 5px;                
-    background-color: rgb(113, 111, 111);           
+    padding: 5px;
+    background-color: rgb(113, 111, 111);
 }
-
 
 /* 🔹 Extra Small Screens (Mobiles) */
 @media (max-width: 480px) {
-    .skills-container, .soft-skill {
-        grid-template-columns: 1fr; /* single column layout */
+
+    .skills-container,
+    .soft-skill {
+        grid-template-columns: 1fr;
+        /* single column layout */
     }
 
-    .skill-card, .skill-box {
+    .skill-card,
+    .skill-box {
         padding: 20px;
     }
 
